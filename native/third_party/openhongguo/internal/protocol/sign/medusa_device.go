@@ -42,7 +42,7 @@ var (
 	medusaEmulatorFlags = []byte{0x08, 0, 0, 0, 0, 0, 0, 0}
 	// medusaDeviceFlags is message field 10 on a real device. Its first two
 	// bytes are also bytes 4 and 5 of x-gorgon.
-	medusaDeviceFlags = []byte{0x04, 0x05, 0, 0, 0, 0, 0, 0}
+	medusaDeviceFlags = []byte{0, 0, 0, 0, 0, 0, 0, 0}
 )
 
 // flags is message field 10.
